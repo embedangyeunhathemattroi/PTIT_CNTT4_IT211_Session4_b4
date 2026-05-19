@@ -1,0 +1,23 @@
+@PathVariable
+Lấy dữ liệu trên URL path
+Dùng để xác định tài nguyên cụ thể
+Ví dụ:
+GET /api/v1/movies/M001
+@PathVariable String movieId
+@RequestParam
+Lấy dữ liệu sau dấu ?
+Dùng cho lọc/tìm kiếm
+
+GET /api/v1/movies?genre=Sci-Fi
+@RequestParam String genre
+
+Tình huống A dùng @PathVariable
+vì M001 là ID của phim.
+
+ Tình huống B dùng @RequestParam
+vì genre là điều kiện lọc dữ liệu.
+
+Không nên hoán đổi vì:
+
+ID resource → thuộc URL path
+Filter/search → thuộc query parameter
